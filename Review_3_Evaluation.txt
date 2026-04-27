@@ -1,0 +1,100 @@
+*************************************************************************************
+To Submit - on or before April 17
+
+To explain 
+	data set 
+	database 
+	algorithm
+	exeuction of algorithm - edge, fog, cloud
+	UI
+	real time data 
+	test cases 
+
+	qualitative measures
+	quantitative measures
+	Tables 
+	Graphs
+	Metrics
+		justification of component selection 
+		calibration of sensors
+		validation of sensor value 
+		execution time - time efficiency
+		space - space efficiency 
+		energy - power efficiency 
+		response time to events 
+		efficiency of communication block - packet delivery ratio, packet loss, packet in error
+
+	hardware prototype - fuctionality wise snapshots with explanation 
+	comparative analysis with survey (reference publication, patent, company products)
+
+To Submit 
+	Review 1 doc
+	Survey – Comparative Analysis of existing Solutions 
+	Survey – Comparative Analysis of IPRs (Patents)
+	Survey – Comparative Analysis of Company products 
+
+	Review 2 doc
+
+	Project Demo – Existing Implementation and Proposed Work (Differentiation)
+		Demo (Minimum Prototype of 7 blocks is mandatory)
+
+	Report of min 20 pages in detail (since book chapter requires at least 15 pages)
+		Report (after verification - to be uploaded in vtop on or before April 17th 2026)
+
+	Share the final consolidated (combined Review-1, Review-2, Review-3 (above explanation part) presentation – ppt file
+
+	Poster – soft and hard copy - about the project in concise form 
+
+	Github link – block diagram, circuit diagram, components list and total cost, dataset, source code, any other reference files 
+		Share the entire code and dataset (if any) – github link – entire code, dataset, any external references 
+
+	Video recording of the project demo – youtube channel link or google drive video link 
+		Video recording of the presentation (you can record it online also – Teams or Zoom or Google)	
+
+	IEEE format 2 column – manuscript draft of min 7 pages 
+		Draft manuscript (min 7 pages) in IEEE 2-Column format for at least conference or journal or book chapter (13 pages)
+		Turnit-in - Plagiarism check – Turnit-in (<=10%)
+		Turnit-in - AI Similarity Check (<=20%)
+
+	IPR – IDF_B template draft 
+
+	Project Expo 	
+*************************************************************************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*************************************************************************************
+Working principle 
+Interfacing 
+Programming logic
+Debugging 
+Optimization 
+Simulation
+Final working model
+
+These are what minimum we expect in the project work 
+And so it matches with CO3
+
+CO4 - Networking Protocols
+CO2 - special purpose computing system
+CO1 - MCU selection
+*************************************************************************************

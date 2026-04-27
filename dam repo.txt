@@ -1,0 +1,65 @@
+#define trigPin 5
+#define echoPin 6
+#define vibPin 2
+#define buzzer 7
+#define soilPin A0
+
+int distanceThreshold = 20;
+int soilThreshold = 300;
+int vibrationThreshold = HIGH;
+
+void setup() {
+  Serial.begin(9600);
+
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+  pinMode(vibPin, INPUT);
+  pinMode(buzzer, OUTPUT);
+}
+
+void loop() {
+
+  int soilVal = analogRead(soilPin);
+  int vibration = digitalRead(vibPin);
+
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+
+  long duration = pulseIn(echoPin, HIGH, 30000);
+  float distance = duration * 0.034 / 2;
+
+  Serial.println("------ SENSOR DATA ------");
+  Serial.print("Soil: "); Serial.println(soilVal);
+  Serial.print("Distance: "); Serial.println(distance);
+  Serial.print("Vibration: "); Serial.println(vibration);
+
+  bool alert = false;
+
+  if (distance < distanceThreshold) {
+    Serial.println("🚨 Water Level HIGH!");
+    alert = true;
+  }
+
+  if (vibration == vibrationThreshold) {
+    Serial.println("🚨 Vibration Detected!");
+    alert = true;
+  }
+
+  if (soilVal < soilThreshold) {
+    Serial.println("🚨 Soil TOO WET!");
+    alert = true;
+  }
+
+  if (alert) {
+    tone(buzzer, 1000);
+  } else {
+    noTone(buzzer);
+  }
+
+  Serial.println("--------------------------\n");
+
+  delay(15000);
+}
